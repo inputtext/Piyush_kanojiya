@@ -1,6 +1,6 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f0f0f,100:1f1f1f"/>
 
-<h1 align="center">Hey 👋 I'm Pk</h1>
+<h1 align="center">Hey 👋 I'm Piyush Kanojiya</h1>
 
 <p align="center">
 Frontend Developer • Full Stack Learner • DSA
